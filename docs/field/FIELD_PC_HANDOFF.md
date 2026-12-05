@@ -1,7 +1,7 @@
 # GVO — Handoff canónico al PC de campo
 
 Fecha: 2026-08-18
-**Estado al 26 de noviembre de 2026.** GVO 1.2.0 R2 está activa en MOMOTTO_PC. El acta de campo registra la instalación, las comprobaciones de los QR de entrada y el alcance de la prueba de veinte clientes. [Acta vigente](../releases/GVO_1.2.0_R2_CAMPO.md).
+**Estado al 5 de diciembre de 2026.** GVO 1.2.1 está activa en MOMOTTO_PC. El acta registra la lectura de las dos fotos, el recorrido por HTTPS con las cuatro salas, las mediciones de carga y las pruebas físicas pendientes. [Acta vigente](../releases/GVO_1.2.1.md) · [Instalación de R2 y red de visitantes](../releases/GVO_1.2.0_R2_CAMPO.md).
 
 La [instalación de 1.1.3](../releases/GVO_1.1.3.md) conserva los datos del corte anterior. La [acta editorial R2](../releases/GVO_1.2.0_R2.md) identifica el producto que dio origen al despliegue.
 

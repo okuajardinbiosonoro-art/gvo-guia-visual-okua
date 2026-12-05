@@ -2,7 +2,7 @@
 
 GVO acompaña la visita al Jardín Biosonoro de OKÚA. Lía guía al visitante desde el primer encuentro con una planta hasta la escucha de una composición. Cada sala propone una forma distinta de mirar, tocar o escuchar. La guía se abre en el navegador del teléfono, en español o en inglés. El jardín sirve las imágenes, las tipografías y el sonido desde su propia red.
 
-**GVO 1.2.0 R2 en el jardín · 26 de noviembre de 2026.** José David aprobó la edición final y autorizó su instalación en MOMOTTO_PC. El visitante se conecta al Wi-Fi del jardín con el primer QR y abre la guía por HTTPS con el segundo. [Instalación, carteles y pruebas de campo](docs/releases/GVO_1.2.0_R2_CAMPO.md) · [Cambios de la edición](docs/releases/GVO_1.2.0_R2.md)
+**GVO 1.2.1 en el jardín · 5 de diciembre de 2026.** Con la cámara del teléfono se escanea el primer QR para conectarse al Wi-Fi y el segundo para abrir la guía. Dentro de GVO, el lector reconoce los carteles morados de las salas II a V según el número que llevan impreso. [Pruebas de los seis QR](docs/releases/GVO_1.2.1.md) · [Edición editorial R2](docs/releases/GVO_1.2.0_R2.md)
 
 > **Derechos y permisos.** Para reutilizar el código o los materiales propios de GVO, solicita autorización previa al proyecto OKÚA. Esto incluye la marca, Lía, los textos, las ilustraciones y los materiales sonoros. Las dependencias y tipografías de terceros conservan sus respectivas licencias. Puedes iniciar la solicitud indicando el material y el uso previsto. [Condiciones de uso](LICENSE.md) · [Solicitar permiso a OKÚA](https://github.com/okuajardinbiosonoro-art/gvo-guia-virtual-okua/issues/new)
 

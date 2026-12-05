@@ -33,3 +33,31 @@ Los originales en negro sobre blanco siguen su correspondencia habitual.
 Para una visita ya abierta con la edición anterior, recargar GVO en la misma
 pestaña al salir del lector permite obtener la actualización conservando el
 progreso guardado en ese navegador.
+
+## Instalación y comprobación en MOMOTTO_PC
+
+El 5 de diciembre se compiló desde el commit
+`23db375434dbeb1f3dba81f632cd56cf4dd4d186`. Pasaron las 741 pruebas
+de la aplicación. Se validó el recorrido sobre la compilación final en staging
+y se repitió la ráfaga antes de activarla. Los 20 clientes llegaron a Portada,
+con 18,33 s en el percentil 95 y 2.931 respuestas.
+
+Campo activó el directorio de la nueva versión mediante recarga de Caddy.
+El índice de `/qr/start` respondió HTTP 200 con certificado válido y SHA-256
+`1112314c1bedcd3fecb1e3a574646fbd7353b6cb9ddc62ac80ae3e442107061c`.
+Se conservan el directorio R2 y la copia de la configuración anterior.
+
+| Prueba en la instalación activa | Resultado |
+| --- | --- |
+| Cartel de conexión | El QR de la foto coincide en red, seguridad y clave con el original de OKUA-GVO verificado en campo. |
+| Cartel de inicio | Coincidencia exacta del enlace. La sesión nueva abrió la guía en el navegador habitual de prueba por HTTPS. |
+| Cuatro carteles morados | En cámara simulada, las cuatro salidas rechazaron un cartel fuera de orden y aceptaron el correspondiente a su rótulo. La sesión llegó al Mirador y guardó las Polaroids Jardín y Navidad. |
+| Ráfaga de entrada por HTTPS | 20 de 20 llegaron a Portada. Percentil 95 de 25,66 s, 2.180 respuestas, 140.072.073 bytes y cero errores de cliente. |
+| Salas y 16 audios locales por HTTPS | 20 clientes, 7.040 solicitudes, 720.495.220 bytes y cero errores de estado, longitud o huella. Incluye solicitudes parciales de audio. |
+
+Las pruebas de 1.2.1 usaron Chromium y clientes HTTP desde MOMOTTO_PC hacia
+la IP de la interfaz local del servidor. En la comprobación anterior con R2,
+un iPhone físico abrió el mismo inicio por el MikroTik con la VPN desactivada,
+tanto con datos móviles apagados como encendidos. La lectura de estas dos hojas
+con las cámaras físicas de iPhone y Android y el rendimiento con veinte equipos
+por radio siguen pendientes de validación en campo.
