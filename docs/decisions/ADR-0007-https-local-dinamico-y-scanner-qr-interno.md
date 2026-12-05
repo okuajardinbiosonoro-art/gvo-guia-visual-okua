@@ -7,6 +7,11 @@ visitante en campo.
 
 ## Contexto
 
+Desde GVO 1.2.1, el lector integrado reconoce también los carteles de módulos
+claros impresos en campo. Interpreta el rótulo de esa tirada antes de verificar
+el token canónico contra la estación actual. [Correspondencia de las dos
+tiradas](../02_FLUJO_QR_Y_ESTACIONES.md#carteles-morados-del-jardín--gvo-121).
+
 El handoff I→II, II→III, III→IV y IV→V depende del scanner QR integrado. Los navegadores móviles bloquean `getUserMedia` cuando GVO se abre en `http://<IP-LAN>`. La IPv4 del equipo cambia al cambiar de red, por lo que un certificado fijado a una sola dirección tampoco resuelve el uso de campo.
 
 ## Decisión

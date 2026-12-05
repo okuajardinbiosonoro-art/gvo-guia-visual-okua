@@ -1,7 +1,7 @@
 {
   "name": "gvo-guia-virtual-okua",
   "private": true,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "module",
   "scripts": {
     "predev": "node tools/dev/run_https_certificate_setup.mjs",
@@ -43,6 +43,7 @@
   "dependencies": {
     "@fontsource-variable/pixelify-sans": "^5.2.7",
     "@zxing/browser": "^0.1.5",
+    "@zxing/library": "0.21.3",
     "motion": "^12.38.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",

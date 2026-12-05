@@ -335,19 +335,19 @@ export function InterstationQrGate({
       if (import.meta.env.DEV && window.__GVO_QR_TEST_MODE__ === true) return;
       if (videoRef.current) videoRef.current.srcObject = result.stream;
       try {
-        const { BrowserQRCodeReader } = await import("@zxing/browser");
+        const { InterstationQrReader } = await import("./InterstationQrReader");
         if (!isLiveRequest(request) || !videoRef.current) {
           stopCameraStream(result.stream);
           return;
         }
-        const reader = new BrowserQRCodeReader();
+        const reader = new InterstationQrReader();
         const controls = await reader.decodeFromStream(
           result.stream,
           videoRef.current,
           (decoded, error) => {
             if (!isLiveRequest(request)) return;
             if (decoded) {
-              consumePayload(request, decoded.getText());
+              consumePayload(request, reader.stationPayload(decoded.getText()));
               return;
             }
             // ZXing's stable kind survives minification of constructor names.

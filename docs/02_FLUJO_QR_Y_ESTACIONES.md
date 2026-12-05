@@ -1,6 +1,6 @@
 # Flujo QR y estaciones
 
-Actualizado el 25 de noviembre de 2026.
+Actualizado el 5 de diciembre de 2026.
 
 ## Contrato del visitante
 
@@ -47,6 +47,28 @@ permite seguir escaneando. Un fallo de almacenamiento bloquea la navegación y
 ofrece retry sin exigir un segundo escaneo.
 
 ## QR físicos canónicos
+
+### Carteles morados del jardín · GVO 1.2.1
+
+La cámara del teléfono lee los dos carteles de entrada en orden: primero la red
+`OKUA-GVO` y luego la URL HTTPS de inicio. Para cambiar de sala, el visitante
+abre el lector dentro de GVO al terminar la sala y encuadra el cartel que lleva
+el número de la sala siguiente.
+
+| Rótulo impreso | Texto que contiene el QR claro sobre oscuro | Destino reconocido por GVO |
+| --- | --- | --- |
+| Sala II | `/qr/w3` | Sala II |
+| Sala III | `/qr/w2` | Sala III |
+| Sala IV | `/qr/w4` | Sala IV |
+| Sala V | `/qr/w5` | Sala V |
+
+El lector alterna las dos polaridades en la imagen de cámara. Solo aplica
+el intercambio II/III al leer módulos claros sobre fondo oscuro. El resultado
+pasa por la misma validación de estación y progreso. Para futuras tiradas en
+negro sobre blanco se usan los archivos canónicos de la tabla anterior. Una
+tirada nueva con módulos claros debe respetar la tabla de carteles morados.
+
+### Archivos originales en negro sobre blanco
 
 Directorio: [`assets/qr/interstation/`](assets/qr/interstation/README.md).
 
